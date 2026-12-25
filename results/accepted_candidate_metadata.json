@@ -1,0 +1,11 @@
+{
+  "id": "FAM-INC-005",
+  "seed": 20261225,
+  "eps": 1e-12,
+  "reps": 100,
+  "data_sha256": "aa6b6ad21d9fccbd5b9140b1a4da08d5ff8509b2c79a2829172c720da4d084b9",
+  "candidate_checks": 127800,
+  "direct_recomputations": 2581,
+  "aggregation": "pooled per-candidate conditional mean; no accepted candidates contribute zero counts, not zero errors",
+  "verification": "PASS: exact threshold, direct updated memory recall, prior aggregate consistency, conditional decomposition"
+}

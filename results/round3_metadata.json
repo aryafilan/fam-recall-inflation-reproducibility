@@ -1,0 +1,40 @@
+{
+  "id": "FAM-INC-004",
+  "status": "EXPLORATORY",
+  "null_seed": 20261226,
+  "data_sha256": "aa6b6ad21d9fccbd5b9140b1a4da08d5ff8509b2c79a2829172c720da4d084b9",
+  "headroom_identity": {
+    "peak": {
+      "replicates": 100,
+      "size_checks": 700,
+      "mean_constant": 0.7586355782189913,
+      "max_identity_residual": 3.3306690738754696e-16
+    },
+    "balanced": {
+      "replicates": 100,
+      "size_checks": 700,
+      "mean_constant": 0.6546451901585937,
+      "max_identity_residual": 2.220446049250313e-16
+    }
+  },
+  "shuffle": {
+    "peak": {
+      "shuffles": 100,
+      "pairs_per_shuffle": 6441,
+      "pair_checks": 644100,
+      "total_compatible": 0,
+      "max_compatible_per_shuffle": 0,
+      "min_violation_margin": 0.1723076923076923,
+      "duplicate_pairs": 0
+    },
+    "balanced": {
+      "shuffles": 100,
+      "pairs_per_shuffle": 6441,
+      "pair_checks": 644100,
+      "total_compatible": 0,
+      "max_compatible_per_shuffle": 0,
+      "min_violation_margin": 0.22629196736720078,
+      "duplicate_pairs": 0
+    }
+  }
+}

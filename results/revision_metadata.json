@@ -1,0 +1,34 @@
+{
+  "id": "FAM-INC-002",
+  "status": "EXPLORATORY",
+  "reps": 100,
+  "seed": 20261225,
+  "null_seed": 20261226,
+  "mask_seed": 20261227,
+  "K": [
+    1,
+    3,
+    5,
+    10,
+    20,
+    40,
+    80
+  ],
+  "short_filter": "ayah_count >= 10",
+  "variants": [
+    "original_peak",
+    "original_balanced",
+    "no_markers_peak",
+    "long_peak",
+    "long_no_markers_peak",
+    "shuffled_peak"
+  ],
+  "data_sha256": "aa6b6ad21d9fccbd5b9140b1a4da08d5ff8509b2c79a2829172c720da4d084b9",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.4",
+  "matplotlib": "3.10.7",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "candidate_updates": 356800,
+  "fixed_design_evaluations": 47600,
+  "verification": "PASS; envelope witnesses, pairwise compatibility, drift bounds, unit-overlap cases, worst-case candidate, saturation criterion, IFAM perfect recall, nested stability"
+}
