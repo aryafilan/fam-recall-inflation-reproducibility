@@ -1,0 +1,18 @@
+{
+  "id": "FAM-INC-006",
+  "status": "EXPLORATORY",
+  "seed": 20261225,
+  "reps": 100,
+  "eps": 1e-12,
+  "tolerances": [
+    0.0,
+    0.01,
+    0.05,
+    0.1
+  ],
+  "data_sha256": "aa6b6ad21d9fccbd5b9140b1a4da08d5ff8509b2c79a2829172c720da4d084b9",
+  "numpy": "2.5.3",
+  "matplotlib": "3.11.2",
+  "python": "3.13.18",
+  "verification": "PASS: cache equals full recomputation, first profile exact at zero tolerance, one exact profile per zero-tolerance run, FAM-INC-005 errors reproduced, identity matrix recalls all profiles"
+}

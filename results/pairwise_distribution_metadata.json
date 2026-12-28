@@ -1,0 +1,9 @@
+{
+  "id": "FAM-INC-007",
+  "status": "EXPLORATORY",
+  "data_sha256": "aa6b6ad21d9fccbd5b9140b1a4da08d5ff8509b2c79a2829172c720da4d084b9",
+  "python": "3.13.7",
+  "numpy": "2.3.4",
+  "matplotlib": "3.10.7",
+  "verification": "PASS: direct two-pattern recall agrees with inequality for every pair; per-verse scaling invariance tested"
+}
